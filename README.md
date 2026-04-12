@@ -100,7 +100,7 @@ DKTE's Textile and Engineering Institute (Autonomous), Ichalkaranji *(2021–202
 **GenAI:** LLMs, RAG, LangChain  
 **BI Tools:** Power BI, Tableau  
 **Cloud:** AWS, Azure  
-**Tools:** Git, GitHub, VS Code, Jupyter  
+**Tools:** GitHub, VS Code, Jupyter, Spyder, Google Colab
 
 ---
 
@@ -112,12 +112,22 @@ DKTE's Textile and Engineering Institute (Autonomous), Ichalkaranji *(2021–202
 
 ---
 
-## 🤝 Connect
+## 🤝 Let's Connect
 
-[LinkedIn](https://linkedin.com/in/adityaherwade)  
-[GitHub](https://github.com/herwadeaditya)  
-[Portfolio](https://aditya-herwade-aaqdm44.gamma.site/)  
-📧 adityaherwade17@gmail.com  
+<p align="center">
+  <a href="https://linkedin.com/in/adityaherwade">
+    <img src="https://img.shields.io/badge/LinkedIn-Aditya%20Herwade-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://github.com/herwadeaditya">
+    <img src="https://img.shields.io/badge/GitHub-herwadeaditya-black?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://aditya-herwade-aaqdm44.gamma.site/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=google-chrome"/>
+  </a>
+  <a href="mailto:adityaherwade17@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
+  </a>
+</p>
 
 ---
 
