@@ -93,3 +93,32 @@ DKTE's Textile and Engineering Institute (Autonomous), Ichalkaranji *(2021–202
 ---
 
 ## 🛠️ Tech Stack
+
+**Languages:** Python, SQL, MATLAB  
+**ML:** Scikit-learn, TensorFlow, Pandas, NumPy  
+**Deep Learning:** ANN, CNN, NLP  
+**GenAI:** LLMs, RAG, LangChain  
+**BI Tools:** Power BI, Tableau  
+**Cloud:** AWS, Azure  
+**Tools:** Git, GitHub, VS Code, Jupyter  
+
+---
+
+## 📈 Currently
+
+- 💼 Data Scientist Intern @ WEBiSOFTECH  
+- 🌱 Learning **LangChain & LLM fine-tuning**  
+- 👀 Open to full-time ML / Data roles  
+
+---
+
+## 🤝 Connect
+
+[LinkedIn](https://linkedin.com/in/adityaherwade)  
+[GitHub](https://github.com/herwadeaditya)  
+[Portfolio](https://aditya-herwade-aaqdm44.gamma.site/)  
+📧 adityaherwade17@gmail.com  
+
+---
+
+⭐ *Actively seeking opportunities in Data Science & Machine Learning*
