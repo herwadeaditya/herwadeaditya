@@ -5,7 +5,7 @@
 📍 Ichalkaranji, Maharashtra, India  
 📧 adityaherwade17@gmail.com  
 
-🔗 [GitHub](https://github.com/herwadeaditya) | 🌐 [Portfolio](https://aditya-herwade-aaqdm44.gamma.site/)
+🔗 [GitHub](https://github.com/herwadeaditya) | 💼 [LinkedIn](https://linkedin.com/in/aditya-herwade) | 🌐 [Portfolio](https://aditya-herwade-aaqdm44.gamma.site/)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green?style=flat&logo=google-chrome)](https://aditya-herwade-aaqdm44.gamma.site/)
 
@@ -115,7 +115,7 @@ DKTE's Textile and Engineering Institute (Autonomous), Ichalkaranji *(2021–202
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://linkedin.com/in/adityaherwade">
+  <a href="https://linkedin.com/in/aditya-herwade">
     <img src="https://img.shields.io/badge/LinkedIn-Aditya%20Herwade-blue?style=for-the-badge&logo=linkedin"/>
   </a>
   <a href="https://github.com/herwadeaditya">
