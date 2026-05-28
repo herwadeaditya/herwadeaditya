@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Aditya Herwade
 
-**Data Scientist | Machine Learning Engineer | AI & NLP | Python | Power BI | Generative AI**
+**Data Scientist | ML Engineer | Python · SQL · NLP · OpenCV · Scikit-learn | Power BI | 3 Live Projects | AWS & MathWorks Certified | Deloitte Recognised**
 
 📍 Ichalkaranji, Maharashtra, India  
 📧 adityaherwade17@gmail.com  
